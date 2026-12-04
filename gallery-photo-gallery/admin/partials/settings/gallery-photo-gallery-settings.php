@@ -512,366 +512,386 @@ $loader_iamge = "<span class='display_none ays_gpg_loader_box'><img src='". AYS_
                         <hr>
                         <div class="form-group row">
                             <div class="col-sm-12">
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_first_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's first name that was filled in their WordPress site during registration.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_last_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's last name that was filled in their WordPress site during registration.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>  
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_display_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's display name that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_nickname%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's nickname that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_website_url%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's website url that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_wordpress_email%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's email that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_wordpress_roles%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's role(s) when logged-in. In case the user is not logged-in, the field will be empty.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_ip_address%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's IP address.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_id%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's ID when logged-in. In case the user is not logged-in, the field will be empty.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_registered%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The user's registration date when logged-in. In case the user is not logged-in, the field will be empty.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%gallery_id%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The ID of the gallery.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_title%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The title of the gallery.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_category_title%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The title of the gallery category.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_category_description%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The description of the gallery category.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_images_count%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the current gallery images count.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the author of the current gallery.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_nickname%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the current gallery author's nickname that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_email%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the current gallery author's email that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_display_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the current gallery author's Display name that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_website_url%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the current gallery author's Website URL that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_registered%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the current gallery author's registered date that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%creation_date%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The creation date of the current gallery.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_date%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__("It will show the current date when loading the gallery.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_time%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the current time when loading the gallery.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_day%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the current day when loading the gallery.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_month%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "It will show the current month when loading the gallery.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_page_link%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Prints the webpage link where the current gallery is posted.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%admin_email%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the admin's email that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_nickname%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the post author's nickname that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_email%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "Shows the post author's email that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_display_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The Display name of the author of the post.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_first_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The First name of the author of the post.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_last_name%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The Last name of the author of the post.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_website_url%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The website url of the author of the post.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_roles%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The role(s) of the author of the post when logged-in. In case the user is not logged-in, the field will be empty.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_title%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The Post title of the current post.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_id%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The ID of the current post.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%site_title%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The title of the website.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%site_description%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The description of the website.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
-                                <p class="vmessage">
-                                    <strong>
-                                        <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%home_page_url%%" />
-                                    </strong>
-                                    <span> - </span>
-                                    <span style="font-size:18px;">
-                                        <?php echo esc_html__( "The URL of the home page.", 'gallery-photo-gallery'); ?>
-                                    </span>
-                                </p>
+                                <fieldset>
+                                    <legend>
+                                        <strong style="font-size:30px;">[ ]</strong>
+                                        <h5><?php echo esc_html__('General Message Variables','gallery-photo-gallery'); ?></h5>
+                                    </legend>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_date%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__("It will show the current date when loading the gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%home_page_url%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The URL of the home page.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%site_title%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The title of the website.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%site_description%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The description of the website.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%admin_email%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Shows the admin's email that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                </fieldset><!-- General Message Variables -->
+                                <hr>
+                                <fieldset>
+                                    <legend>
+                                        <strong style="font-size:30px;">[ ]</strong>
+                                        <h5><?php echo esc_html__('User Message Variables','gallery-photo-gallery'); ?></h5>
+                                    </legend>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_first_name%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's first name that was filled in their WordPress site during registration.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_last_name%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's last name that was filled in their WordPress site during registration.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>  
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_display_name%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's display name that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_nickname%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's nickname that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_website_url%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's website url that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_wordpress_email%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's email that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_wordpress_roles%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's role(s) when logged-in. In case the user is not logged-in, the field will be empty.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_ip_address%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's IP address.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_id%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's ID when logged-in. In case the user is not logged-in, the field will be empty.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%user_registered%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The user's registration date when logged-in. In case the user is not logged-in, the field will be empty.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                </fieldset><!-- User Message Variables -->
+                                <hr>
+                                <fieldset>
+                                    <legend>
+                                        <strong style="font-size:30px;">[ ]</strong>
+                                        <h5><?php echo esc_html__('Gallery Message Variables','gallery-photo-gallery'); ?></h5>
+                                    </legend>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%gallery_id%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The ID of the gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_title%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The title of the gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_category_title%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The title of the gallery category.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_category_description%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The description of the gallery category.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_images_count%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "It will show the current gallery images count.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "It will show the author of the current gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_nickname%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Shows the current gallery author's nickname that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_email%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Shows the current gallery author's email that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_display_name%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Shows the current gallery author's Display name that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_website_url%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Shows the current gallery author's Website URL that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_author_registered%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Shows the current gallery author's registered date that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%creation_date%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The creation date of the current gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>                                    
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_time%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "It will show the current time when loading the gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_day%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "It will show the current day when loading the gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_month%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "It will show the current month when loading the gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_page_link%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Prints the webpage link where the current gallery is posted.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>                                
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_nickname%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Shows the post author's nickname that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_email%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "Shows the post author's email that was filled in their WordPress profile.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_display_name%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The Display name of the author of the post.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_first_name%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The First name of the author of the post.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_last_name%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The Last name of the author of the post.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_website_url%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The website url of the author of the post.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_author_roles%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The role(s) of the author of the post when logged-in. In case the user is not logged-in, the field will be empty.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_title%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The Post title of the current post.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%post_id%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "The ID of the current post.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                </fieldset><!-- Gallery Message Variables -->
                             </div>
                         </div>
                     </div>
