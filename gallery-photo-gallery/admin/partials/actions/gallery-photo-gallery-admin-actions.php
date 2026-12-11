@@ -886,7 +886,7 @@ $gpg_accordion_svg_html = '
                         }
 
                         if(strpos(trim($images[$key], "https:"), $this_site_path) !== false){
-                            $query = "SELECT * FROM `".$wpdb->prefix."posts` WHERE `post_type` = 'attachment' AND `guid` = '".$images[$key]."'";
+                            $query = $wpdb->prepare( "SELECT * FROM `".$wpdb->prefix."posts` WHERE `post_type` = 'attachment' AND `guid` = %s", $images[$key] );
                             $result_img =  $wpdb->get_results( $query, "ARRAY_A" );
                             if(!empty($result_img)){
                                 $img_thmb_size = wp_get_attachment_image_src($result_img[0]['ID'],  'thumbnail');
@@ -988,7 +988,7 @@ $gpg_accordion_svg_html = '
                 <?php                    
                     foreach ( $images as $key => $image ) {
                         if(strpos(trim($images[$key], "https:"), $this_site_path) !== false){
-                            $query = "SELECT * FROM `".$wpdb->prefix."posts` WHERE `post_type` = 'attachment' AND `guid` = '".$images[$key]."'";
+                            $query = $wpdb->prepare( "SELECT * FROM `".$wpdb->prefix."posts` WHERE `post_type` = 'attachment' AND `guid` = %s", $images[$key] );
                             $result_img =  $wpdb->get_results( $query, "ARRAY_A" );
                             if(!empty($result_img)){
                                 $img_thmb_size = wp_get_attachment_image_src($result_img[0]['ID'],  'thumbnail');

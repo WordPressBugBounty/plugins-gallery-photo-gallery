@@ -315,7 +315,7 @@ class Galleries_List_Table extends WP_List_Table{
                 $images_dates           = (isset( $data['ays-image-date']) &&  $data['ays-image-date'] != '') ? sanitize_text_field( implode( "***", $data['ays-image-date'] ) ) : '';
 
                 // Gallery categories IDs
-                $category_ids = isset( $data['ays_gallery_cat'] ) && $data['ays_gallery_cat'] != '' ? array_map( 'sanitize_text_field', $data['ays_gallery_cat'] ) : array();
+                $category_ids = isset( $data['ays_gallery_cat'] ) && $data['ays_gallery_cat'] != '' ? array_filter( array_map( 'absint', (array) $data['ays_gallery_cat'] ) ) : array();
                 $category_ids = empty( $category_ids ) ? '' : implode( ',', $category_ids );
                 
                 $image_categories       = (isset($data['ays_gallery_category']) && $data['ays_gallery_category'] != '') ? sanitize_text_field( implode('***', $data['ays_gallery_category']) ) : '';
@@ -950,9 +950,9 @@ class Galleries_List_Table extends WP_List_Table{
             }
         }
 
-        $search = ( isset( $_REQUEST['s'] ) ) ? esc_sql( sanitize_text_field( $_REQUEST['s'] ) ) : false;
+        $search = ( isset( $_REQUEST['s'] ) ) ? sanitize_text_field( wp_unslash( $_REQUEST['s'] ) ) : false;
         if( $search ){
-            $filter[] = sprintf(" title LIKE '%%%s%%' ", esc_sql( $wpdb->esc_like( $search ) ) );
+            $filter[] = $wpdb->prepare( " title LIKE %s ", '%' . $wpdb->esc_like( $search ) . '%' );
         }
         
         if(count($filter) !== 0){
@@ -1243,7 +1243,7 @@ class Galleries_List_Table extends WP_List_Table{
             $gallery_image_url = $gallery_image;
             $this_site_path = trim( get_site_url(), "https:" );
             if( strpos( trim( $gallery_image_url, "https:" ), $this_site_path ) !== false ){ 
-                $query = "SELECT * FROM `" . $wpdb->prefix . "posts` WHERE `post_type` = 'attachment' AND `guid` = '" . $gallery_image_url . "'";
+                $query = $wpdb->prepare( "SELECT * FROM `" . $wpdb->prefix . "posts` WHERE `post_type` = 'attachment' AND `guid` = %s", $gallery_image_url );
                 $result_img =  $wpdb->get_results( $query, "ARRAY_A" );
                 if( ! empty( $result_img ) ){
                     $url_img = wp_get_attachment_image_src( $result_img[0]['ID'], 'thumbnail' );
@@ -1349,7 +1349,8 @@ class Galleries_List_Table extends WP_List_Table{
         global $wpdb;
 
         $gallery_categories_table = esc_sql( $wpdb->prefix . "ays_gpg_gallery_categories" );
-        $gallery_category_id = ( isset( $item['category_ids'] ) && $item['category_ids'] != "" ) ?  esc_sql( sanitize_text_field( $item['category_ids'] ) ) : 0;
+        $gallery_category_ids = ( isset( $item['category_ids'] ) && $item['category_ids'] != "" ) ? array_filter( array_map( 'absint', explode( ',', $item['category_ids'] ) ) ) : array();
+        $gallery_category_id = ! empty( $gallery_category_ids ) ? implode( ',', $gallery_category_ids ) : 0;
         
         $sql = "SELECT * FROM {$gallery_categories_table} WHERE id IN (" . $gallery_category_id . ")";
         $result = $wpdb->get_results( $sql );
@@ -1504,8 +1505,8 @@ class Galleries_List_Table extends WP_List_Table{
             "per_page"    => $per_page //WE have to determine how many items to show on a page
         ) );
 
-        $search = ( isset( $_REQUEST['s'] ) ) ? esc_sql( sanitize_text_field( $_REQUEST['s'] ) ) : false;
-        $do_search = ( $search ) ? sprintf(" title LIKE '%%%s%%' ", esc_sql( $wpdb->esc_like( $search ) ) ) : '';
+        $search = ( isset( $_REQUEST['s'] ) ) ? sanitize_text_field( wp_unslash( $_REQUEST['s'] ) ) : false;
+        $do_search = ( $search ) ? $wpdb->prepare( " title LIKE %s ", '%' . $wpdb->esc_like( $search ) . '%' ) : '';
 
         $this->items = $this->get_galleries( $per_page, $current_page,$do_search );
     }

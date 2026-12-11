@@ -1389,7 +1389,7 @@ class Gallery_Photo_Gallery_Public {
     public function ays_get_gallery_by_id( $id ) {
         global $wpdb;
 
-        $sql = "SELECT * FROM {$wpdb->prefix}ays_gallery WHERE id={$id}";
+        $sql = $wpdb->prepare( "SELECT * FROM {$wpdb->prefix}ays_gallery WHERE id = %d", absint( $id ) );
 
         $result = $wpdb->get_row( $sql, "ARRAY_A" );
 
@@ -1409,9 +1409,12 @@ class Gallery_Photo_Gallery_Public {
     public static function get_gallery_category_by_id($id){
         global $wpdb;
 
-        $sql = "SELECT *
+        $sql = $wpdb->prepare(
+            "SELECT *
                 FROM {$wpdb->prefix}ays_gallery_categories
-                WHERE id=" . $id;
+                WHERE id = %d",
+            absint( $id )
+        );
 
         $category = $wpdb->get_row($sql, 'ARRAY_A');
 
@@ -1441,9 +1444,12 @@ class Gallery_Photo_Gallery_Public {
     public static function get_gallery_general_category_by_id($id){
         global $wpdb;
 
-        $sql = "SELECT *
+        $sql = $wpdb->prepare(
+            "SELECT *
                 FROM {$wpdb->prefix}ays_gpg_gallery_categories
-                WHERE id=" . $id;
+                WHERE id = %d",
+            absint( $id )
+        );
 
         $category = $wpdb->get_row($sql, 'ARRAY_A');
 
@@ -1962,7 +1968,7 @@ class Gallery_Photo_Gallery_Public {
                 $imgs_cat_id = array_merge($img_cat_id, $imgs_cat_id);
             }
             if(strpos(trim($img, "https:"), $this_site_path) !== false){ 
-                $query = "SELECT * FROM `".$wpdb->prefix."posts` WHERE `post_type` = 'attachment' AND `guid` = '".$img."'";
+                $query = $wpdb->prepare( "SELECT * FROM `".$wpdb->prefix."posts` WHERE `post_type` = 'attachment' AND `guid` = %s", $img );
                 $result_img =  $wpdb->get_results( $query, "ARRAY_A" );
                 if(!empty($result_img)){
                     $url_img = wp_get_attachment_image_src($result_img[0]['ID'], $image_sizes);
