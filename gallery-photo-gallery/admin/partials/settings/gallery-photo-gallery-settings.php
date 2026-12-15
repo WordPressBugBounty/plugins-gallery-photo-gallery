@@ -803,6 +803,15 @@ $loader_iamge = "<span class='display_none ays_gpg_loader_box'><img src='". AYS_
                                     </p>
                                     <p class="vmessage">
                                         <strong>
+                                            <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_year%%" />
+                                        </strong>
+                                        <span> - </span>
+                                        <span style="font-size:18px;">
+                                            <?php echo esc_html__( "It will show the current year when loading the gallery.", 'gallery-photo-gallery'); ?>
+                                        </span>
+                                    </p>
+                                    <p class="vmessage">
+                                        <strong>
                                             <input type="text" onClick="this.setSelectionRange(0, this.value.length)" readonly value="%%current_gallery_page_link%%" />
                                         </strong>
                                         <span> - </span>
